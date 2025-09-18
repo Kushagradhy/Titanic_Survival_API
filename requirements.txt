@@ -1,0 +1,6 @@
+pandas~=2.2.3
+joblib~=1.4.2
+scikit-learn~=1.7.2
+fastapi~=0.116.1
+pydantic~=2.10.3
+uvicorn[standard]
